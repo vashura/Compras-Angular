@@ -1,0 +1,13 @@
+services:
+  angular-dev:
+    image: compras-angular:1.0
+    container_name: angular-dev
+    ports:
+      - "4200:4200"
+    volumes:
+      # Ruta relativa al repo Angular (hermano en el filesystem)
+      - ../app:/app
+    working_dir: /app
+    tty: true
+    stdin_open: true
+    command: sh
